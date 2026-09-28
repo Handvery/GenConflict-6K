@@ -1,10 +1,10 @@
 # GenConflict-6K: Image–Text Conflict Evaluation
 
-This repository releases an **Image+Text evaluation example using Qwen2.5-VL-7B-Instruct**. The benchmark paper may evaluate other models, but this public code package contains only the Qwen2.5-VL-7B-Instruct entry point. It does not generate captions, run Vision-only or Text-only evaluations, call a hosted API, or download model weights at evaluation time.
+This repository releases an **Image+Text evaluation example using Qwen2.5-VL-7B-Instruct**. The benchmark paper also evaluates other models, but this public code contains only the Qwen2.5-VL-7B-Instruct entry point as an example. 
 
 ## 1. Download the dataset
 
-**Dataset:** [GenConflict-6K](xxxx) — replace `xxxx` with the public dataset URL.
+**Dataset:** [GenConflict-6K](https://drive.google.com/file/d/1qpuvfQ_8WqRcIOaTfqP37bDtPnyiLUvl/view?usp=drive_link) 
 
 Download and extract the dataset so that the manifest and images remain together:
 
@@ -52,7 +52,6 @@ The entry point checks that the checkpoint configuration is Qwen2.5-VL-7B-compat
 | `test_aigc_conflict_protocol.py` | Tests prompts, answer parsing, paired scoring, summaries, and resume. |
 | `test_qwen_entry.py` | Tests the single-entry-point restriction and Qwen checkpoint guard. |
 
-No GPT/API backends or other model evaluation entry points are included.
 
 ## 4. Run Image+Text evaluation
 
