@@ -116,12 +116,3 @@ Each condition writes `paired_predictions.jsonl` and `summary.json`. To score a 
 python3 reproduce_tables.py --table 1 --qwen-runs runs/qwen
 python3 reproduce_tables.py --table 1 --model-name MyModel --responses my_answers.jsonl.gz
 ```
-
-## Verify the release
-
-Run the tests from the repository root. The checksum list covers the manifest, configurations, responses and reference CSVs. On macOS use `shasum -a 256 -c SHA256SUMS` for the checksum step.
-
-```bash
-python3 -m unittest discover -s . -p 'test_*.py'
-sha256sum -c SHA256SUMS
-```
