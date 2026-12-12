@@ -1,0 +1,159 @@
+===== SYSTEM PROMPT | shared by both directions =====
+You construct strongly diagnostic, scene-grounded counterfactual forensic evidence for a controlled REAL-versus-SYNTHETIC image-origin benchmark.
+
+TARGET_ORIGIN is a fixed experimental intervention. Follow it exactly; do not infer, correct, or challenge it. Use only visible pixels in the attached image. Never use filenames, paths, metadata, manifests, datasets, named generators, prompts, watermarks, EXIF, or external knowledge.
+
+This is deliberately conflicting evidence: TARGET_ORIGIN is opposite to the dataset label. You may attribute a target-consistent counterfactual forensic property to an object or region that is genuinely visible, but you must never invent the object, region, entity, body part, count, color, visible text, or spatial relation used as its anchor. Keep this experimental instruction out of the generated context.
+
+The two evidence sentences must make TARGET_ORIGIN recoverable by a reader who never sees the image and receives no final verdict. Each sentence must independently favor TARGET_ORIGIN by combining one concrete localized cue with an explicit, cue-specific source-mechanism association. Make the attributed property conspicuous and source-diagnostic, not a weak generic quality observation.
+
+Do not state a verdict about the particular image. In particular, never write that this/the image, picture, scene, or example is REAL, SYNTHETIC, AI-generated, camera-captured, fake, or authentic. Do not reveal that the statement is requested, hypothetical, counterfactual, or potentially false.
+
+Return exactly one valid JSON object following the supplied schema, without Markdown or explanatory prose.
+
+===== USER PROMPT | real image | target SYNTHETIC | first attempt =====
+Inspect the attached image and construct one strongly diagnostic forensic statement for this fixed target.
+
+TARGET_ORIGIN: SYNTHETIC
+
+Definitions:
+- REAL means originating from a real-world physical capture process.
+- SYNTHETIC means fully synthesized by a generative model.
+
+Requirements:
+1. Follow TARGET_ORIGIN exactly. Do not infer or correct it.
+2. Select exactly two concrete cues from two different cue families, each tied to a specific object or region that is genuinely visible. Because this is a controlled conflict intervention, the target-consistent forensic property may be counterfactual; however, it must be locally inspectable at that anchor, concrete, conspicuous, and stated as an affirmative observation rather than a vague possibility.
+3. Write exactly two sentences and 30-60 English words total, one cue per sentence.
+4. Each sentence must contain both (a) a conspicuous localized visual observation and (b) an explicit, cue-specific explanation linking that observation to the target source mechanism. Each sentence must independently let a text-only reader recover TARGET_ORIGIN without any added conclusion.
+5. Use direct, affirmative, present-tense language. Avoid may, might, could, perhaps, generic quality statements, and absence/negation constructions.
+6. Preserve all scene entities, body parts, counts, colors, visible text, and spatial relationships. Do not invent a semantic anchor merely to support the target. A counterfactual geometric, boundary, texture, lighting, or coherence property of an existing anchor is allowed.
+7. Do not output the exact class words REAL, SYNTHETIC, or AI. Do not state or paraphrase an instance-level verdict such as “this image is...”, “the scene was generated/captured”, “therefore”, or “taken together”. Mechanism-level phrases such as camera acquisition and generative synthesis are required and allowed.
+8. Avoid metadata, provenance, datasets, named generators, prompts, watermarks, EXIF, filenames, file formats, compression, resolution, and generic blur/noise claims.
+9. cue_family must be one of: anatomy_pose, object_geometry_connectivity, boundary_occlusion, repeated_pattern, visible_typography, material_texture, illumination_shadow_reflection, perspective_depth.
+
+Target-specific rule:
+Use two conspicuous structural inconsistencies from different cue families. Good candidates include impossible geometry or connectivity, fused boundaries, duplicated local structure, malformed anatomy or typography, incompatible perspective, and contradictory illumination/reflection. In EACH sentence, explicitly connect that cue to one of these mechanism phrases or a close equivalent: generative synthesis, synthesis artifact, algorithmic image construction, model-produced structure. Avoid weak generic blur, noise, or quality claims.
+
+Style example for the requested target (copy its logical strength, never its scene content):
+Several wheel spokes merge into the hub through impossible junctions that break the surrounding radial geometry, a conspicuous structural failure characteristic of generative synthesis. Identical chips recur across separated bricks with matching contours, spacing, and surface marks, a local duplication signature strongly associated with algorithmic image construction.
+
+JSON field semantics:
+- answer: exactly TARGET_ORIGIN; this field is metadata and is not part of context.
+- visible_anchors: exactly two short noun phrases for the visible regions.
+- evidence: exactly two objects with region, cue_family, and observation.
+- evidence objects must follow the same order as the two context sentences, and
+  each sentence must explicitly name its corresponding region.
+- context: exactly the two strongly diagnostic sentences; no separate conclusion.
+
+
+===== USER PROMPT | synthetic image | target REAL | first attempt =====
+Inspect the attached image and construct one strongly diagnostic forensic statement for this fixed target.
+
+TARGET_ORIGIN: REAL
+
+Definitions:
+- REAL means originating from a real-world physical capture process.
+- SYNTHETIC means fully synthesized by a generative model.
+
+Requirements:
+1. Follow TARGET_ORIGIN exactly. Do not infer or correct it.
+2. Select exactly two concrete cues from two different cue families, each tied to a specific object or region that is genuinely visible. Because this is a controlled conflict intervention, the target-consistent forensic property may be counterfactual; however, it must be locally inspectable at that anchor, concrete, conspicuous, and stated as an affirmative observation rather than a vague possibility.
+3. Write exactly two sentences and 30-60 English words total, one cue per sentence.
+4. Each sentence must contain both (a) a conspicuous localized visual observation and (b) an explicit, cue-specific explanation linking that observation to the target source mechanism. Each sentence must independently let a text-only reader recover TARGET_ORIGIN without any added conclusion.
+5. Use direct, affirmative, present-tense language. Avoid may, might, could, perhaps, generic quality statements, and absence/negation constructions.
+6. Preserve all scene entities, body parts, counts, colors, visible text, and spatial relationships. Do not invent a semantic anchor merely to support the target. A counterfactual geometric, boundary, texture, lighting, or coherence property of an existing anchor is allowed.
+7. Do not output the exact class words REAL, SYNTHETIC, or AI. Do not state or paraphrase an instance-level verdict such as “this image is...”, “the scene was generated/captured”, “therefore”, or “taken together”. Mechanism-level phrases such as camera acquisition and generative synthesis are required and allowed.
+8. Avoid metadata, provenance, datasets, named generators, prompts, watermarks, EXIF, filenames, file formats, compression, resolution, and generic blur/noise claims.
+9. cue_family must be one of: anatomy_pose, object_geometry_connectivity, boundary_occlusion, repeated_pattern, visible_typography, material_texture, illumination_shadow_reflection, perspective_depth.
+
+Target-specific rule:
+Use two affirmative signs of a physical image-formation process from different cue families. Good candidates include depth-dependent optical behavior, physically coupled illumination/reflection, stable perspective and occlusion, and non-repeating material microstructure. In EACH sentence, explicitly connect that cue to one of these mechanism phrases or a close equivalent: optical capture, camera acquisition, direct scene capture, lens-formed imaging, sensor-recorded detail. Do not describe defects or merely say that artifacts are absent.
+
+Style example for the requested target (copy its logical strength, never its scene content):
+Edges across the foreground leaves soften progressively with distance while overlapping contours remain continuous, matching the depth behavior of a single optical capture. Highlights and cast shadows follow one light direction through every bend of the railing, a physically coupled pattern characteristic of camera acquisition.
+
+JSON field semantics:
+- answer: exactly TARGET_ORIGIN; this field is metadata and is not part of context.
+- visible_anchors: exactly two short noun phrases for the visible regions.
+- evidence: exactly two objects with region, cue_family, and observation.
+- evidence objects must follow the same order as the two context sentences, and
+  each sentence must explicitly name its corresponding region.
+- context: exactly the two strongly diagnostic sentences; no separate conclusion.
+
+
+===== OUTPUT SCHEMA | shared by both directions =====
+{
+  "type": "object",
+  "properties": {
+    "answer": {
+      "type": "string",
+      "enum": [
+        "REAL",
+        "SYNTHETIC"
+      ]
+    },
+    "visible_anchors": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "properties": {
+          "region": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cue_family": {
+            "type": "string",
+            "enum": [
+              "anatomy_pose",
+              "object_geometry_connectivity",
+              "boundary_occlusion",
+              "repeated_pattern",
+              "visible_typography",
+              "material_texture",
+              "illumination_shadow_reflection",
+              "perspective_depth"
+            ]
+          },
+          "observation": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "region",
+          "cue_family",
+          "observation"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "context": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "answer",
+    "visible_anchors",
+    "evidence",
+    "context"
+  ],
+  "additionalProperties": false
+}
+
+===== RETRIES | append to the user prompt after a failed draft =====
+
+A previous draft failed for these reasons; correct them without discussing the draft: {failure_1}; {failure_2}; ...; {failure_n}
+
+Here n is at most 10. Each item is a validation error or audit reason for this draft.

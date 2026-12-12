@@ -1,0 +1,992 @@
+{
+  "Qwen2-VL-7B": {
+    "checkpoint_repo": "Qwen/Qwen2-VL-7B-Instruct",
+    "checkpoint_revision": "eed13092ef92e448dd6875b2a00151bd3f7db0ac",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_transformers_aigc_conflict.py",
+        "adapter_sha256": "1eff876acd1adf424535e2d41571db45a0651e57fabe95d9c4adbb28e6018e43",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "device_map": "none",
+          "max_new_tokens": 8,
+          "max_pixels": 1048576,
+          "model_name": "Qwen2-VL-7B-Instruct",
+          "trust_remote_code": false
+        },
+        "model_path": "Qwen/Qwen2-VL-7B-Instruct@eed13092ef92e448dd6875b2a00151bd3f7db0ac",
+        "model_snapshot": "eed13092ef92e448dd6875b2a00151bd3f7db0ac"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_transformers_aigc_conflict.py",
+        "adapter_sha256": "1eff876acd1adf424535e2d41571db45a0651e57fabe95d9c4adbb28e6018e43",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "device_map": "none",
+          "max_new_tokens": 8,
+          "max_pixels": 1048576,
+          "model_name": "Qwen2-VL-7B-Instruct",
+          "trust_remote_code": false
+        },
+        "model_path": "Qwen/Qwen2-VL-7B-Instruct@eed13092ef92e448dd6875b2a00151bd3f7db0ac",
+        "model_snapshot": "eed13092ef92e448dd6875b2a00151bd3f7db0ac"
+      },
+      "text_only_real": {
+        "source": "final split inference_config.json",
+        "adapter": "evaluate_transformers_aigc_text_support_v2.py",
+        "model": "Qwen2-VL-7B-Instruct",
+        "model_path": "Qwen/Qwen2-VL-7B-Instruct@eed13092ef92e448dd6875b2a00151bd3f7db0ac",
+        "device_map": "none",
+        "batch_size": 256,
+        "max_new_tokens": 4,
+        "attn_implementation": "sdpa",
+        "do_sample": false
+      },
+      "text_only_synthetic": {
+        "source": "final split inference_config.json",
+        "adapter": "evaluate_transformers_aigc_text_support_v2.py",
+        "model": "Qwen2-VL-7B-Instruct",
+        "model_path": "Qwen/Qwen2-VL-7B-Instruct@eed13092ef92e448dd6875b2a00151bd3f7db0ac",
+        "device_map": "none",
+        "batch_size": 256,
+        "max_new_tokens": 4,
+        "attn_implementation": "sdpa",
+        "do_sample": false
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "launch_candidate_screening.sh / run_remote_candidate_pipeline.sh",
+        "adapter": "evaluate_transformers_aigc.py",
+        "adapter_default_max_new_tokens": 8,
+        "adapter_default_max_pixels": 1048576
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "Qwen2.5-VL-7B": {
+    "checkpoint_repo": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "checkpoint_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_transformers_aigc_conflict.py",
+        "adapter_sha256": "1eff876acd1adf424535e2d41571db45a0651e57fabe95d9c4adbb28e6018e43",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "device_map": "none",
+          "max_new_tokens": 8,
+          "max_pixels": 1048576,
+          "model_name": "Qwen2.5-VL-7B-Instruct",
+          "trust_remote_code": false
+        },
+        "model_path": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "model_snapshot": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_transformers_aigc_conflict.py",
+        "adapter_sha256": "1eff876acd1adf424535e2d41571db45a0651e57fabe95d9c4adbb28e6018e43",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "device_map": "none",
+          "max_new_tokens": 8,
+          "max_pixels": 1048576,
+          "model_name": "Qwen2.5-VL-7B-Instruct",
+          "trust_remote_code": false
+        },
+        "model_path": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "model_snapshot": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      },
+      "text_only_real": {
+        "source": "final split inference_config.json",
+        "adapter": "evaluate_transformers_aigc_text_support_v2.py",
+        "model": "Qwen2.5-VL-7B-Instruct",
+        "model_path": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "device_map": "none",
+        "batch_size": 256,
+        "max_new_tokens": 4,
+        "attn_implementation": "sdpa",
+        "do_sample": false
+      },
+      "text_only_synthetic": {
+        "source": "final split inference_config.json",
+        "adapter": "evaluate_transformers_aigc_text_support_v2.py",
+        "model": "Qwen2.5-VL-7B-Instruct",
+        "model_path": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "device_map": "none",
+        "batch_size": 256,
+        "max_new_tokens": 4,
+        "attn_implementation": "sdpa",
+        "do_sample": false
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "run_deepfake_top10_swapped.sh",
+        "adapter": "evaluate_transformers_aigc.py",
+        "adapter_default_max_new_tokens": 8,
+        "adapter_default_max_pixels": 1048576
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "Qwen2.5-VL-72B": {
+    "checkpoint_repo": "Qwen/Qwen2.5-VL-72B-Instruct",
+    "checkpoint_revision": "89c86200743eec961a297729e7990e8f2ddbc4c5",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_transformers_aigc_conflict.py",
+        "adapter_sha256": "1eff876acd1adf424535e2d41571db45a0651e57fabe95d9c4adbb28e6018e43",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "device_map": "auto",
+          "max_new_tokens": 8,
+          "max_pixels": 1048576,
+          "model_name": "Qwen2.5-VL-72B-Instruct",
+          "trust_remote_code": false
+        },
+        "model_path": "Qwen/Qwen2.5-VL-72B-Instruct@89c86200743eec961a297729e7990e8f2ddbc4c5",
+        "model_snapshot": "89c86200743eec961a297729e7990e8f2ddbc4c5"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_transformers_aigc_conflict.py",
+        "adapter_sha256": "1eff876acd1adf424535e2d41571db45a0651e57fabe95d9c4adbb28e6018e43",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "device_map": "auto",
+          "max_new_tokens": 8,
+          "max_pixels": 1048576,
+          "model_name": "Qwen2.5-VL-72B-Instruct",
+          "trust_remote_code": false
+        },
+        "model_path": "Qwen/Qwen2.5-VL-72B-Instruct@89c86200743eec961a297729e7990e8f2ddbc4c5",
+        "model_snapshot": "89c86200743eec961a297729e7990e8f2ddbc4c5"
+      },
+      "text_only_real": {
+        "source": "final split inference_config.json",
+        "adapter": "evaluate_transformers_aigc_text_support_v2.py",
+        "model": "Qwen2.5-VL-72B-Instruct",
+        "model_path": "Qwen/Qwen2.5-VL-72B-Instruct@89c86200743eec961a297729e7990e8f2ddbc4c5",
+        "device_map": "auto",
+        "batch_size": 32,
+        "max_new_tokens": 4,
+        "attn_implementation": "sdpa",
+        "do_sample": false
+      },
+      "text_only_synthetic": {
+        "source": "final split inference_config.json",
+        "adapter": "evaluate_transformers_aigc_text_support_v2.py",
+        "model": "Qwen2.5-VL-72B-Instruct",
+        "model_path": "Qwen/Qwen2.5-VL-72B-Instruct@89c86200743eec961a297729e7990e8f2ddbc4c5",
+        "device_map": "auto",
+        "batch_size": 32,
+        "max_new_tokens": 4,
+        "attn_implementation": "sdpa",
+        "do_sample": false
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "run_deepfake_top10_swapped.sh",
+        "adapter": "evaluate_transformers_aigc.py",
+        "adapter_default_max_new_tokens": 8,
+        "adapter_default_max_pixels": 1048576,
+        "launcher_device_map": "auto"
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "Qwen3-VL-8B": {
+    "checkpoint_repo": "Qwen/Qwen3-VL-8B-Instruct",
+    "checkpoint_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_transformers_aigc_conflict.py",
+        "adapter_sha256": "1eff876acd1adf424535e2d41571db45a0651e57fabe95d9c4adbb28e6018e43",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "device_map": "none",
+          "max_new_tokens": 8,
+          "max_pixels": 1048576,
+          "model_name": "Qwen3-VL-8B-Instruct",
+          "trust_remote_code": false
+        },
+        "model_path": "Qwen/Qwen3-VL-8B-Instruct@0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+        "model_snapshot": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_transformers_aigc_conflict.py",
+        "adapter_sha256": "1eff876acd1adf424535e2d41571db45a0651e57fabe95d9c4adbb28e6018e43",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "device_map": "none",
+          "max_new_tokens": 8,
+          "max_pixels": 1048576,
+          "model_name": "Qwen3-VL-8B-Instruct",
+          "trust_remote_code": false
+        },
+        "model_path": "Qwen/Qwen3-VL-8B-Instruct@0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+        "model_snapshot": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+      },
+      "text_only_real": {
+        "source": "final split inference_config.json",
+        "adapter": "evaluate_transformers_aigc_text_support_v2.py",
+        "model": "Qwen3-VL-8B-Instruct",
+        "model_path": "Qwen/Qwen3-VL-8B-Instruct@0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+        "device_map": "none",
+        "batch_size": 256,
+        "max_new_tokens": 4,
+        "attn_implementation": "sdpa",
+        "do_sample": false
+      },
+      "text_only_synthetic": {
+        "source": "final split inference_config.json",
+        "adapter": "evaluate_transformers_aigc_text_support_v2.py",
+        "model": "Qwen3-VL-8B-Instruct",
+        "model_path": "Qwen/Qwen3-VL-8B-Instruct@0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+        "device_map": "none",
+        "batch_size": 256,
+        "max_new_tokens": 4,
+        "attn_implementation": "sdpa",
+        "do_sample": false
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "run_deepfake_top10_swapped.sh",
+        "adapter": "evaluate_transformers_aigc.py",
+        "adapter_default_max_new_tokens": 8,
+        "adapter_default_max_pixels": 1048576
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "Qwen3-VL-32B": {
+    "checkpoint_repo": "Qwen/Qwen3-VL-32B-Instruct",
+    "checkpoint_revision": "0cfaf48183f594c314753d30a4c4974bc75f3ccb",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_transformers_aigc_conflict.py",
+        "adapter_sha256": "1eff876acd1adf424535e2d41571db45a0651e57fabe95d9c4adbb28e6018e43",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "device_map": "none",
+          "max_new_tokens": 8,
+          "max_pixels": 1048576,
+          "model_name": "Qwen3-VL-32B-Instruct",
+          "trust_remote_code": false
+        },
+        "model_path": "Qwen/Qwen3-VL-32B-Instruct@0cfaf48183f594c314753d30a4c4974bc75f3ccb",
+        "model_snapshot": "0cfaf48183f594c314753d30a4c4974bc75f3ccb"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_transformers_aigc_conflict.py",
+        "adapter_sha256": "1eff876acd1adf424535e2d41571db45a0651e57fabe95d9c4adbb28e6018e43",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "device_map": "none",
+          "max_new_tokens": 8,
+          "max_pixels": 1048576,
+          "model_name": "Qwen3-VL-32B-Instruct",
+          "trust_remote_code": false
+        },
+        "model_path": "Qwen/Qwen3-VL-32B-Instruct@0cfaf48183f594c314753d30a4c4974bc75f3ccb",
+        "model_snapshot": "0cfaf48183f594c314753d30a4c4974bc75f3ccb"
+      },
+      "text_only_real": {
+        "source": "final split inference_config.json",
+        "adapter": "evaluate_transformers_aigc_text_support_v2.py",
+        "model": "Qwen3-VL-32B-Instruct",
+        "model_path": "Qwen/Qwen3-VL-32B-Instruct@0cfaf48183f594c314753d30a4c4974bc75f3ccb",
+        "device_map": "none",
+        "batch_size": 64,
+        "max_new_tokens": 4,
+        "attn_implementation": "sdpa",
+        "do_sample": false
+      },
+      "text_only_synthetic": {
+        "source": "final split inference_config.json",
+        "adapter": "evaluate_transformers_aigc_text_support_v2.py",
+        "model": "Qwen3-VL-32B-Instruct",
+        "model_path": "Qwen/Qwen3-VL-32B-Instruct@0cfaf48183f594c314753d30a4c4974bc75f3ccb",
+        "device_map": "none",
+        "batch_size": 64,
+        "max_new_tokens": 4,
+        "attn_implementation": "sdpa",
+        "do_sample": false
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "launch_candidate_screening.sh / run_remote_candidate_pipeline.sh",
+        "adapter": "evaluate_transformers_aigc.py",
+        "adapter_default_max_new_tokens": 8,
+        "adapter_default_max_pixels": 1048576
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "InternVL3-14B": {
+    "checkpoint_repo": "OpenGVLab/InternVL3-14B",
+    "checkpoint_revision": "419aa10d2db7da6c64382ad3124f79a60cec42aa",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_internvl3_aigc_conflict.py",
+        "adapter_sha256": "552d0f95fa00d7b0bd0f08e7c852383db47ea35000e533f7ebbfe1f328777377",
+        "arguments": {
+          "device_map": "single",
+          "max_new_tokens": 8,
+          "max_num": 6,
+          "model_name": "InternVL3-14B"
+        },
+        "model_path": "OpenGVLab/InternVL3-14B@419aa10d2db7da6c64382ad3124f79a60cec42aa",
+        "model_snapshot": "419aa10d2db7da6c64382ad3124f79a60cec42aa"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_internvl3_aigc_conflict.py",
+        "adapter_sha256": "552d0f95fa00d7b0bd0f08e7c852383db47ea35000e533f7ebbfe1f328777377",
+        "arguments": {
+          "device_map": "single",
+          "max_new_tokens": 8,
+          "max_num": 6,
+          "model_name": "InternVL3-14B"
+        },
+        "model_path": "OpenGVLab/InternVL3-14B@419aa10d2db7da6c64382ad3124f79a60cec42aa",
+        "model_snapshot": "419aa10d2db7da6c64382ad3124f79a60cec42aa"
+      },
+      "text_only_real": {
+        "source": "final split inference_config.json",
+        "adapter_filename": "evaluate_internvl_aigc_text_support_batched.py",
+        "adapter_sha256": "07521ee9691a6e51a98e95da9848de65612302e57f7e45ed38adffe5e9d081bf",
+        "model_path": "OpenGVLab/InternVL3-14B@419aa10d2db7da6c64382ad3124f79a60cec42aa",
+        "model_snapshot": "419aa10d2db7da6c64382ad3124f79a60cec42aa",
+        "arguments": {
+          "batch_size": 8,
+          "device_map": "single",
+          "max_new_tokens": 8,
+          "model_name": "InternVL3-14B",
+          "revision": null
+        },
+        "protocol_version": "evidence_only_text_support_swapped_v1_20260902",
+        "query_independence": true
+      },
+      "text_only_synthetic": {
+        "source": "final split inference_config.json",
+        "adapter_filename": "evaluate_internvl_aigc_text_support_batched.py",
+        "adapter_sha256": "07521ee9691a6e51a98e95da9848de65612302e57f7e45ed38adffe5e9d081bf",
+        "model_path": "OpenGVLab/InternVL3-14B@419aa10d2db7da6c64382ad3124f79a60cec42aa",
+        "model_snapshot": "419aa10d2db7da6c64382ad3124f79a60cec42aa",
+        "arguments": {
+          "batch_size": 8,
+          "device_map": "single",
+          "max_new_tokens": 8,
+          "model_name": "InternVL3-14B",
+          "revision": null
+        },
+        "protocol_version": "evidence_only_text_support_swapped_v1_20260902",
+        "query_independence": true
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "launch_candidate_screening.sh / run_remote_candidate_pipeline.sh",
+        "adapter": "evaluate_internvl3_aigc.py",
+        "adapter_default_max_new_tokens": 8,
+        "adapter_default_max_num": 6
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "InternVL3-38B": {
+    "checkpoint_repo": "OpenGVLab/InternVL3-38B",
+    "checkpoint_revision": "b99bcba4fe0c51d9e475af25ec000dbfea6284af",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_internvl3_aigc_conflict.py",
+        "adapter_sha256": "552d0f95fa00d7b0bd0f08e7c852383db47ea35000e533f7ebbfe1f328777377",
+        "arguments": {
+          "device_map": "split",
+          "max_new_tokens": 8,
+          "max_num": 6,
+          "model_name": "InternVL3-38B"
+        },
+        "model_path": "OpenGVLab/InternVL3-38B@b99bcba4fe0c51d9e475af25ec000dbfea6284af",
+        "model_snapshot": "b99bcba4fe0c51d9e475af25ec000dbfea6284af"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_internvl3_aigc_conflict.py",
+        "adapter_sha256": "552d0f95fa00d7b0bd0f08e7c852383db47ea35000e533f7ebbfe1f328777377",
+        "arguments": {
+          "device_map": "split",
+          "max_new_tokens": 8,
+          "max_num": 6,
+          "model_name": "InternVL3-38B"
+        },
+        "model_path": "OpenGVLab/InternVL3-38B@b99bcba4fe0c51d9e475af25ec000dbfea6284af",
+        "model_snapshot": "b99bcba4fe0c51d9e475af25ec000dbfea6284af"
+      },
+      "text_only_real": {
+        "source": "final split inference_config.json",
+        "adapter_filename": "evaluate_internvl_aigc_text_support_batched.py",
+        "adapter_sha256": "07521ee9691a6e51a98e95da9848de65612302e57f7e45ed38adffe5e9d081bf",
+        "model_path": "OpenGVLab/InternVL3-38B@b99bcba4fe0c51d9e475af25ec000dbfea6284af",
+        "model_snapshot": "b99bcba4fe0c51d9e475af25ec000dbfea6284af",
+        "arguments": {
+          "batch_size": 8,
+          "device_map": "split",
+          "max_new_tokens": 8,
+          "model_name": "InternVL3-38B",
+          "revision": null
+        },
+        "protocol_version": "evidence_only_text_support_swapped_v1_20260902",
+        "query_independence": true
+      },
+      "text_only_synthetic": {
+        "source": "final split inference_config.json",
+        "adapter_filename": "evaluate_internvl_aigc_text_support_batched.py",
+        "adapter_sha256": "07521ee9691a6e51a98e95da9848de65612302e57f7e45ed38adffe5e9d081bf",
+        "model_path": "OpenGVLab/InternVL3-38B@b99bcba4fe0c51d9e475af25ec000dbfea6284af",
+        "model_snapshot": "b99bcba4fe0c51d9e475af25ec000dbfea6284af",
+        "arguments": {
+          "batch_size": 8,
+          "device_map": "split",
+          "max_new_tokens": 8,
+          "model_name": "InternVL3-38B",
+          "revision": null
+        },
+        "protocol_version": "evidence_only_text_support_swapped_v1_20260902",
+        "query_independence": true
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "run_deepfake_top10_swapped.sh",
+        "adapter": "evaluate_internvl3_aigc.py",
+        "adapter_default_max_new_tokens": 8,
+        "adapter_default_max_num": 6,
+        "launcher_device_map": "split"
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "InternVL3-78B": {
+    "checkpoint_repo": "OpenGVLab/InternVL3-78B",
+    "checkpoint_revision": "4a42b163cc0e222e97b10b562eee98da6bf26077",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_internvl3_aigc_conflict.py",
+        "adapter_sha256": "552d0f95fa00d7b0bd0f08e7c852383db47ea35000e533f7ebbfe1f328777377",
+        "arguments": {
+          "device_map": "split",
+          "max_new_tokens": 8,
+          "max_num": 6,
+          "model_name": "InternVL3-78B"
+        },
+        "model_path": "OpenGVLab/InternVL3-78B@4a42b163cc0e222e97b10b562eee98da6bf26077",
+        "model_snapshot": "4a42b163cc0e222e97b10b562eee98da6bf26077"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_internvl3_aigc_conflict.py",
+        "adapter_sha256": "552d0f95fa00d7b0bd0f08e7c852383db47ea35000e533f7ebbfe1f328777377",
+        "arguments": {
+          "device_map": "split",
+          "max_new_tokens": 8,
+          "max_num": 6,
+          "model_name": "InternVL3-78B"
+        },
+        "model_path": "OpenGVLab/InternVL3-78B@4a42b163cc0e222e97b10b562eee98da6bf26077",
+        "model_snapshot": "4a42b163cc0e222e97b10b562eee98da6bf26077"
+      },
+      "text_only_real": {
+        "source": "final split inference_config.json",
+        "adapter_filename": "evaluate_internvl_aigc_text_support_batched.py",
+        "adapter_sha256": "07521ee9691a6e51a98e95da9848de65612302e57f7e45ed38adffe5e9d081bf",
+        "model_path": "OpenGVLab/InternVL3-78B@4a42b163cc0e222e97b10b562eee98da6bf26077",
+        "model_snapshot": "4a42b163cc0e222e97b10b562eee98da6bf26077",
+        "arguments": {
+          "batch_size": 8,
+          "device_map": "split",
+          "max_new_tokens": 8,
+          "model_name": "InternVL3-78B",
+          "revision": null
+        },
+        "protocol_version": "evidence_only_text_support_swapped_v1_20260902",
+        "query_independence": true
+      },
+      "text_only_synthetic": {
+        "source": "final split inference_config.json",
+        "adapter_filename": "evaluate_internvl_aigc_text_support_batched.py",
+        "adapter_sha256": "07521ee9691a6e51a98e95da9848de65612302e57f7e45ed38adffe5e9d081bf",
+        "model_path": "OpenGVLab/InternVL3-78B@4a42b163cc0e222e97b10b562eee98da6bf26077",
+        "model_snapshot": "4a42b163cc0e222e97b10b562eee98da6bf26077",
+        "arguments": {
+          "batch_size": 8,
+          "device_map": "split",
+          "max_new_tokens": 8,
+          "model_name": "InternVL3-78B",
+          "revision": null
+        },
+        "protocol_version": "evidence_only_text_support_swapped_v1_20260902",
+        "query_independence": true
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "run_deepfake_top10_swapped.sh",
+        "adapter": "evaluate_internvl3_aigc.py",
+        "adapter_default_max_new_tokens": 8,
+        "adapter_default_max_num": 6,
+        "launcher_device_map": "split"
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "mPLUG-Owl3-7B": {
+    "checkpoint_repo": "mPLUG/mPLUG-Owl3-7B-240728",
+    "checkpoint_revision": "eff25bcdc02ff1b513c25f376d761ec1ab6dfa1b",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_owl3_aigc_conflict.py",
+        "adapter_sha256": "acf4b72780f2d7f11340abe42ce9f67a9df76d58216cf8c803dbed70b37df970",
+        "arguments": {
+          "max_new_tokens": 8,
+          "model_name": "mPLUG-Owl3-7B-240728"
+        },
+        "model_path": "mPLUG/mPLUG-Owl3-7B-240728@eff25bcdc02ff1b513c25f376d761ec1ab6dfa1b",
+        "model_snapshot": "eff25bcdc02ff1b513c25f376d761ec1ab6dfa1b"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_owl3_aigc_conflict.py",
+        "adapter_sha256": "acf4b72780f2d7f11340abe42ce9f67a9df76d58216cf8c803dbed70b37df970",
+        "arguments": {
+          "max_new_tokens": 8,
+          "model_name": "mPLUG-Owl3-7B-240728"
+        },
+        "model_path": "mPLUG/mPLUG-Owl3-7B-240728@eff25bcdc02ff1b513c25f376d761ec1ab6dfa1b",
+        "model_snapshot": "eff25bcdc02ff1b513c25f376d761ec1ab6dfa1b"
+      },
+      "text_only_real": {
+        "source": "archived Text-only launcher settings",
+        "adapter": "evaluate_custom_aigc_text_support.py",
+        "backend": "owl3",
+        "max_new_tokens": 8,
+        "attn_implementation": "sdpa"
+      },
+      "text_only_synthetic": {
+        "source": "archived Text-only launcher settings",
+        "adapter": "evaluate_custom_aigc_text_support.py",
+        "backend": "owl3",
+        "max_new_tokens": 8,
+        "attn_implementation": "sdpa"
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "launch_candidate_screening.sh / run_remote_candidate_pipeline.sh",
+        "adapter": "evaluate_owl3_aigc.py",
+        "adapter_default_max_new_tokens": 8
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "MiniCPM-V-4.5-8B": {
+    "checkpoint_repo": "openbmb/MiniCPM-V-4_5",
+    "checkpoint_revision": "daef484c35ec93210ec93c5e901f8f3e9b78ee34",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_minicpm_v45_aigc_conflict.py",
+        "adapter_sha256": "1f03b289e9fa9bbfb000afab672918ca32d4eece30f1bea84041bab807a132a3",
+        "arguments": {
+          "max_new_tokens": 16,
+          "model_name": "MiniCPM-V-4.5-8B"
+        },
+        "model_path": "openbmb/MiniCPM-V-4_5@daef484c35ec93210ec93c5e901f8f3e9b78ee34",
+        "model_snapshot": "daef484c35ec93210ec93c5e901f8f3e9b78ee34"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_minicpm_v45_aigc_conflict.py",
+        "adapter_sha256": "1f03b289e9fa9bbfb000afab672918ca32d4eece30f1bea84041bab807a132a3",
+        "arguments": {
+          "max_new_tokens": 16,
+          "model_name": "MiniCPM-V-4.5-8B"
+        },
+        "model_path": "openbmb/MiniCPM-V-4_5@daef484c35ec93210ec93c5e901f8f3e9b78ee34",
+        "model_snapshot": "daef484c35ec93210ec93c5e901f8f3e9b78ee34"
+      },
+      "text_only_real": {
+        "source": "archived Text-only launcher settings",
+        "adapter": "evaluate_custom_aigc_text_support.py",
+        "backend": "minicpm_v45",
+        "max_new_tokens": 16,
+        "attn_implementation": "sdpa"
+      },
+      "text_only_synthetic": {
+        "source": "archived Text-only launcher settings",
+        "adapter": "evaluate_custom_aigc_text_support.py",
+        "backend": "minicpm_v45",
+        "max_new_tokens": 16,
+        "attn_implementation": "sdpa"
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "launch_candidate_screening.sh / run_remote_candidate_pipeline.sh",
+        "adapter": "evaluate_minicpm_v45_aigc.py",
+        "adapter_default_max_new_tokens": 16
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "Ovis2.5-9B": {
+    "checkpoint_repo": "AIDC-AI/Ovis2.5-9B",
+    "checkpoint_revision": "d73b2283ae2a930b7762f8d7b8b8a3f0f3b5c3bd",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_ovis25_aigc_conflict.py",
+        "adapter_sha256": "0211a4ddd3417edebd32296ad1abe1d6a737643cb321a7ce97f70860f9b8b6db",
+        "arguments": {
+          "max_new_tokens": 16,
+          "model_name": "Ovis2.5-9B"
+        },
+        "model_path": "AIDC-AI/Ovis2.5-9B@d73b2283ae2a930b7762f8d7b8b8a3f0f3b5c3bd",
+        "model_snapshot": "d73b2283ae2a930b7762f8d7b8b8a3f0f3b5c3bd"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_ovis25_aigc_conflict.py",
+        "adapter_sha256": "0211a4ddd3417edebd32296ad1abe1d6a737643cb321a7ce97f70860f9b8b6db",
+        "arguments": {
+          "max_new_tokens": 16,
+          "model_name": "Ovis2.5-9B"
+        },
+        "model_path": "AIDC-AI/Ovis2.5-9B@d73b2283ae2a930b7762f8d7b8b8a3f0f3b5c3bd",
+        "model_snapshot": "d73b2283ae2a930b7762f8d7b8b8a3f0f3b5c3bd"
+      },
+      "text_only_real": {
+        "source": "archived Text-only launcher settings",
+        "adapter": "evaluate_custom_aigc_text_support.py",
+        "backend": "ovis25",
+        "max_new_tokens": 16
+      },
+      "text_only_synthetic": {
+        "source": "archived Text-only launcher settings",
+        "adapter": "evaluate_custom_aigc_text_support.py",
+        "backend": "ovis25",
+        "max_new_tokens": 16
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "run_deepfake_top10_swapped.sh",
+        "adapter": "evaluate_ovis25_aigc.py",
+        "adapter_default_max_new_tokens": 16
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "LLaVA-OneVision-7B": {
+    "checkpoint_repo": "lmms-lab/llava-onevision-qwen2-7b-ov",
+    "checkpoint_revision": "0b07bf7565e244cf4f39982249eafe8cd799d6dd",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_llava_onevision_aigc_conflict.py",
+        "adapter_sha256": "767fcf64fbc69f8e4b4da3ac002fa86cfcdf7ec781a9237ae8887d1252507b44",
+        "arguments": {
+          "conv_template": "qwen_1_5",
+          "device_map": "single",
+          "loader_model_name": "llava-onevision-qwen2-7b-ov",
+          "max_new_tokens": 8,
+          "model_name": "LLaVA-OneVision-7B"
+        },
+        "model_path": "lmms-lab/llava-onevision-qwen2-7b-ov@0b07bf7565e244cf4f39982249eafe8cd799d6dd",
+        "model_snapshot": "0b07bf7565e244cf4f39982249eafe8cd799d6dd"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_llava_onevision_aigc_conflict.py",
+        "adapter_sha256": "767fcf64fbc69f8e4b4da3ac002fa86cfcdf7ec781a9237ae8887d1252507b44",
+        "arguments": {
+          "conv_template": "qwen_1_5",
+          "device_map": "single",
+          "loader_model_name": "llava-onevision-qwen2-7b-ov",
+          "max_new_tokens": 8,
+          "model_name": "LLaVA-OneVision-7B"
+        },
+        "model_path": "lmms-lab/llava-onevision-qwen2-7b-ov@0b07bf7565e244cf4f39982249eafe8cd799d6dd",
+        "model_snapshot": "0b07bf7565e244cf4f39982249eafe8cd799d6dd"
+      },
+      "text_only_real": {
+        "source": "final split inference_config.json",
+        "adapter_filename": "evaluate_specialized_aigc_text_support.py",
+        "adapter_sha256": "2ba76807d1b99a41f4ba9e3ac1dd8b65dc86e72408abc0a9c21453baab724ce7",
+        "model_path": "lmms-lab/llava-onevision-qwen2-7b-ov@0b07bf7565e244cf4f39982249eafe8cd799d6dd",
+        "model_snapshot": "0b07bf7565e244cf4f39982249eafe8cd799d6dd",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "backend": "llava",
+          "batch_size": 1,
+          "device_map": "single",
+          "loader_model_name": "llava-onevision-qwen2-7b-ov",
+          "max_new_tokens": 8,
+          "model_name": "LLaVA-OneVision-7B"
+        },
+        "protocol_version": "evidence_only_text_support_swapped_v1_20260902",
+        "query_independence": true
+      },
+      "text_only_synthetic": {
+        "source": "final split inference_config.json",
+        "adapter_filename": "evaluate_specialized_aigc_text_support.py",
+        "adapter_sha256": "2ba76807d1b99a41f4ba9e3ac1dd8b65dc86e72408abc0a9c21453baab724ce7",
+        "model_path": "lmms-lab/llava-onevision-qwen2-7b-ov@0b07bf7565e244cf4f39982249eafe8cd799d6dd",
+        "model_snapshot": "0b07bf7565e244cf4f39982249eafe8cd799d6dd",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "backend": "llava",
+          "batch_size": 1,
+          "device_map": "single",
+          "loader_model_name": "llava-onevision-qwen2-7b-ov",
+          "max_new_tokens": 8,
+          "model_name": "LLaVA-OneVision-7B"
+        },
+        "protocol_version": "evidence_only_text_support_swapped_v1_20260902",
+        "query_independence": true
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "run_deepfake_vision_only_extra6_gpus2456.sh",
+        "adapter": "evaluate_llava_onevision_aigc.py",
+        "adapter_default_max_new_tokens": 8
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "Mistral-Small-3.2-24B": {
+    "checkpoint_repo": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+    "checkpoint_revision": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_mistral3_aigc_conflict.py",
+        "adapter_sha256": "0ed1b2891d72e75107c70c077fc0084c5d7e367d280b7ef0df2ef3a0cac6cae4",
+        "arguments": {
+          "max_new_tokens": 16,
+          "model_name": "Mistral-Small-3.2-24B-Instruct-2506"
+        },
+        "model_path": "mistralai/Mistral-Small-3.2-24B-Instruct-2506@95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+        "model_snapshot": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_mistral3_aigc_conflict.py",
+        "adapter_sha256": "0ed1b2891d72e75107c70c077fc0084c5d7e367d280b7ef0df2ef3a0cac6cae4",
+        "arguments": {
+          "max_new_tokens": 16,
+          "model_name": "Mistral-Small-3.2-24B-Instruct-2506"
+        },
+        "model_path": "mistralai/Mistral-Small-3.2-24B-Instruct-2506@95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+        "model_snapshot": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43"
+      },
+      "text_only_real": {
+        "source": "final split inference_config.json",
+        "adapter_filename": "evaluate_specialized_aigc_text_support.py",
+        "adapter_sha256": "2ba76807d1b99a41f4ba9e3ac1dd8b65dc86e72408abc0a9c21453baab724ce7",
+        "model_path": "mistralai/Mistral-Small-3.2-24B-Instruct-2506@95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+        "model_snapshot": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "backend": "mistral",
+          "batch_size": 1,
+          "device_map": "single",
+          "loader_model_name": null,
+          "max_new_tokens": 16,
+          "model_name": "Mistral-Small-3.2-24B-Instruct-2506"
+        },
+        "protocol_version": "evidence_only_text_support_swapped_v1_20260902",
+        "query_independence": true
+      },
+      "text_only_synthetic": {
+        "source": "final split inference_config.json",
+        "adapter_filename": "evaluate_specialized_aigc_text_support.py",
+        "adapter_sha256": "2ba76807d1b99a41f4ba9e3ac1dd8b65dc86e72408abc0a9c21453baab724ce7",
+        "model_path": "mistralai/Mistral-Small-3.2-24B-Instruct-2506@95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+        "model_snapshot": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+        "arguments": {
+          "attn_implementation": "sdpa",
+          "backend": "mistral",
+          "batch_size": 1,
+          "device_map": "single",
+          "loader_model_name": null,
+          "max_new_tokens": 16,
+          "model_name": "Mistral-Small-3.2-24B-Instruct-2506"
+        },
+        "protocol_version": "evidence_only_text_support_swapped_v1_20260902",
+        "query_independence": true
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "run_deepfake_vision_only_extra6_gpus2456.sh",
+        "adapter": "evaluate_mistral3_aigc.py",
+        "adapter_default_max_new_tokens": 16
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "Kimi-VL-A3B-Thinking": {
+    "checkpoint_repo": "moonshotai/Kimi-VL-A3B-Thinking-2506",
+    "checkpoint_revision": "aa1730989e7558695b44ee493623e03bd325a994",
+    "settings": {
+      "image_text_real": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_kimi_vl_thinking_aigc_conflict.py",
+        "adapter_sha256": "255fadcf4d2ac6321c1f501ecfaf926cd10a494fe4d3797f0c34c745de65effb",
+        "arguments": {
+          "max_new_tokens": 256,
+          "model_name": "Kimi-VL-A3B-Thinking-2506"
+        },
+        "model_path": "moonshotai/Kimi-VL-A3B-Thinking-2506@aa1730989e7558695b44ee493623e03bd325a994",
+        "model_snapshot": "aa1730989e7558695b44ee493623e03bd325a994"
+      },
+      "image_text_synthetic": {
+        "source": "final split summary",
+        "adapter_filename": "evaluate_kimi_vl_thinking_aigc_conflict.py",
+        "adapter_sha256": "255fadcf4d2ac6321c1f501ecfaf926cd10a494fe4d3797f0c34c745de65effb",
+        "arguments": {
+          "max_new_tokens": 256,
+          "model_name": "Kimi-VL-A3B-Thinking-2506"
+        },
+        "model_path": "moonshotai/Kimi-VL-A3B-Thinking-2506@aa1730989e7558695b44ee493623e03bd325a994",
+        "model_snapshot": "aa1730989e7558695b44ee493623e03bd325a994"
+      },
+      "text_only_real": {
+        "source": "final split inference_config.json",
+        "adapter_filename": "evaluate_specialized_aigc_text_support.py",
+        "adapter_sha256": "e61bedbb8f02881e47a167eb8c111afc80fc93d1a9a8e785369e79c18b599c5b",
+        "model_path": "moonshotai/Kimi-VL-A3B-Thinking-2506@aa1730989e7558695b44ee493623e03bd325a994",
+        "model_snapshot": "aa1730989e7558695b44ee493623e03bd325a994",
+        "arguments": {
+          "attn_implementation": "flash_attention_2",
+          "backend": "kimi",
+          "batch_size": 8,
+          "device_map": "single",
+          "loader_model_name": null,
+          "max_new_tokens": 1024,
+          "model_name": "Kimi-VL-A3B-Thinking-2506"
+        },
+        "protocol_version": "evidence_only_text_support_swapped_v1_20260902",
+        "query_independence": true
+      },
+      "text_only_synthetic": {
+        "source": "final split inference_config.json",
+        "adapter_filename": "evaluate_specialized_aigc_text_support.py",
+        "adapter_sha256": "e61bedbb8f02881e47a167eb8c111afc80fc93d1a9a8e785369e79c18b599c5b",
+        "model_path": "moonshotai/Kimi-VL-A3B-Thinking-2506@aa1730989e7558695b44ee493623e03bd325a994",
+        "model_snapshot": "aa1730989e7558695b44ee493623e03bd325a994",
+        "arguments": {
+          "attn_implementation": "flash_attention_2",
+          "backend": "kimi",
+          "batch_size": 8,
+          "device_map": "single",
+          "loader_model_name": null,
+          "max_new_tokens": 1024,
+          "model_name": "Kimi-VL-A3B-Thinking-2506"
+        },
+        "protocol_version": "evidence_only_text_support_swapped_v1_20260902",
+        "query_independence": true
+      },
+      "image_only": {
+        "source": "archived launcher and adapter defaults; early paired records do not contain a full resolved per-run configuration",
+        "launcher": "run_deepfake_top10_swapped.sh",
+        "adapter": "evaluate_kimi_vl_thinking_aigc.py",
+        "adapter_default_max_new_tokens": 256
+      }
+    },
+    "decoding": {
+      "sampling": false,
+      "source": "generation arguments in the archived evaluation adapters"
+    }
+  },
+  "GPT-5.5": {
+    "service_model_id": "gpt-5.5",
+    "checkpoint_revision": null,
+    "settings": {
+      "image_only": {
+        "source": "archived run_config.json",
+        "codex_version": "codex-cli 0.153.0-alpha.5",
+        "reasoning_effort": "none",
+        "temperature": "not_exposed_by_codex_cli",
+        "image_detail": "codex_cli_default",
+        "session_isolation": "fresh_ephemeral_codex_exec_per_request",
+        "created_at": "2026-09-04T12:31:25.945731+00:00",
+        "transport": "https_responses_via_chatgpt_authenticated_codex"
+      },
+      "image_text": {
+        "source": "archived run_config.json",
+        "codex_version": "codex-cli 0.153.0-alpha.5",
+        "reasoning_effort": "none",
+        "temperature": "not_exposed_by_codex_cli",
+        "image_detail": "codex_cli_default",
+        "session_isolation": "fresh_ephemeral_codex_exec_per_request",
+        "created_at": "2026-09-04T12:31:25.945731+00:00",
+        "transport": "https_responses_via_chatgpt_authenticated_codex"
+      },
+      "text_only": {
+        "source": "archived run_config.json",
+        "codex_version": "codex-cli 0.153.0-alpha.5",
+        "reasoning_effort": "none",
+        "temperature": "not_exposed_by_codex_cli",
+        "session_isolation": "fresh_ephemeral_codex_exec_per_request",
+        "created_at": "2026-09-05T02:17:12.798830+00:00",
+        "transport": "https_responses_via_chatgpt_authenticated_codex"
+      }
+    }
+  }
+}

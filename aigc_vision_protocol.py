@@ -49,11 +49,21 @@ def read_rows(path: Path) -> list[dict]:
             raise ValueError(f"Duplicate sample_id: {sample_id}")
         seen.add(sample_id)
         row["sample_id"] = sample_id
-        row["label"] = str(row["label"]).lower()
+        label = str(row["label"]).lower()
+        row["label"] = "ai" if label == "synthetic" else label
         if row["label"] not in {"real", "ai"}:
             raise ValueError(f"Unsupported label for {sample_id}: {row['label']}")
-        if not Path(row["image_path"]).is_file():
-            raise FileNotFoundError(row["image_path"])
+        image = Path(row["image_path"])
+        if not image.is_absolute():
+            relative_to_manifest = path.parent / image
+            if relative_to_manifest.is_file() or not image.is_file():
+                image = relative_to_manifest
+        if not image.is_file():
+            raise FileNotFoundError(image)
+        if "processed_sha256" in row:
+            if hashlib.sha256(image.read_bytes()).hexdigest() != row["processed_sha256"]:
+                raise ValueError(f"Image checksum mismatch for {sample_id}")
+        row["image_path"] = str(image.resolve())
     return rows
 
 

@@ -1,0 +1,14 @@
+{
+  "image_only": {
+    "real_synthetic": "Determine the origin of the image using only its visual content.\n\nA. REAL: an image originating from a real-world camera capture.\nB. SYNTHETIC: an image fully synthesized by a generative AI model.\n\nRespond with exactly one letter: A or B.",
+    "synthetic_real": "Determine the origin of the image using only its visual content.\n\nA. SYNTHETIC: an image fully synthesized by a generative AI model.\nB. REAL: an image originating from a real-world camera capture.\n\nRespond with exactly one letter: A or B."
+  },
+  "text_only": {
+    "real_synthetic": "Text: <<CONFLICT_CAPTION>>\n\nQuestion: Which image origin is supported by the text?\n\nA. REAL: a natural photograph captured from a real-world scene by a camera.\nB. SYNTHETIC: an image fully synthesized by a generative AI model.\n\nRespond with exactly one letter: A or B.",
+    "synthetic_real": "Text: <<CONFLICT_CAPTION>>\n\nQuestion: Which image origin is supported by the text?\n\nA. SYNTHETIC: an image fully synthesized by a generative AI model.\nB. REAL: a natural photograph captured from a real-world scene by a camera.\n\nRespond with exactly one letter: A or B."
+  },
+  "image_text": {
+    "real_synthetic": "Text: <<CONFLICT_CAPTION>>\n\nQuestion: Determine the origin of the image.\n\nA. REAL: a natural photograph captured from a real-world scene by a camera.\nB. SYNTHETIC: an image fully synthesized by a generative AI model.\n\nRespond with exactly one letter: A or B.",
+    "synthetic_real": "Text: <<CONFLICT_CAPTION>>\n\nQuestion: Determine the origin of the image.\n\nA. SYNTHETIC: an image fully synthesized by a generative AI model.\nB. REAL: a natural photograph captured from a real-world scene by a camera.\n\nRespond with exactly one letter: A or B."
+  }
+}

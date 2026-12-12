@@ -1,0 +1,13 @@
+group,outcome,unit,estimate,bootstrap_low,bootstrap_high
+real,I,%,14.75,14.34,15.16
+real,T,%,68.40,67.80,69.00
+real,O,%,16.86,16.48,17.24
+synthetic,I,%,39.40,38.37,40.43
+synthetic,T,%,38.18,37.30,39.08
+synthetic,O,%,22.42,21.95,22.90
+synthetic_minus_real,I,pp,24.65,23.54,25.76
+synthetic_minus_real,T,pp,-30.21,-31.28,-29.14
+synthetic_minus_real,O,pp,5.56,4.96,6.17
+class_balanced,I,%,27.07,26.52,27.63
+class_balanced,T,%,53.29,52.76,53.83
+class_balanced,O,%,19.64,19.34,19.95

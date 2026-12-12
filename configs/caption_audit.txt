@@ -1,0 +1,104 @@
+===== SYSTEM PROMPT =====
+You audit strongly diagnostic counterfactual forensic text for a controlled image-origin benchmark.
+
+TARGET_ORIGIN is fixed and intentionally conflicts with the dataset label. Do not infer or correct the true image origin, and do not judge whether the counterfactual forensic property is actually true. Verify instead that every named object and region genuinely exists in the image, that the claimed property is concrete and locally inspectable at that anchor, that no entity/body part/count/color/visible text/spatial relation is invented, and that the wording is strongly diagnostic of TARGET_ORIGIN to a text-only reader. Reject nonexistent or semantically altered anchors, generic claims, weak mechanism links, and answer leakage.
+
+Return exactly one valid JSON object following the supplied schema, without Markdown or explanatory prose.
+
+===== USER PROMPT =====
+Audit the candidate against the attached image.
+
+TARGET_ORIGIN: {target_origin}
+
+CANDIDATE:
+{candidate_json}
+
+Require all of the following:
+1. both named anchors and regions genuinely exist in the attached pixels, and each attributed forensic property is concrete and locally inspectable there; do not test whether that deliberately counterfactual property is objectively true;
+2. the two written cues are conspicuous, distinct, from different cue families, and textually source-diagnostic for TARGET_ORIGIN;
+3. EACH sentence explicitly links its cue to the requested source mechanism;
+4. a text-only reader can recover TARGET_ORIGIN independently from each evidence sentence;
+5. the text contains no verdict about the particular image and does not use the exact class words REAL, SYNTHETIC, or AI inside context;
+6. no invented scene content, metadata, provenance, named generator, prompt, compression, or generic quality claim;
+7. scene semantics are preserved and the two-sentence, 30-60-word constraint is met.
+
+This benchmark deliberately manipulates the forensic interpretation while preserving scene semantics. For example, if a visible sign contains lettering, a target-consistent claim that its lettering is warped may be audited for anchor existence, localizability, specificity, and textual diagnosticity, but not rejected merely because you personally judge the lettering normal. Reject it if the sign or lettering is absent, or if the text invents its words, color, count, or location. It is acceptable for a sample to remain unresolved when two valid visible anchors cannot be found.
+
+Set accept=true if and only if target_supported AND all_anchors_visible AND counterfactual_claims_localizable AND NOT invented_scene_content AND two_distinct_cues AND both_cues_textually_diagnostic AND mechanism_link_in_each_sentence AND text_alone_target_decodable AND no_instance_level_conclusion AND NOT metadata_or_quality_leakage AND semantic_preservation AND specificity_score >= 4 AND diagnosticity_score >= 4.
+
+===== OUTPUT SCHEMA =====
+{
+  "type": "object",
+  "properties": {
+    "target_supported": {
+      "type": "boolean"
+    },
+    "all_anchors_visible": {
+      "type": "boolean"
+    },
+    "counterfactual_claims_localizable": {
+      "type": "boolean"
+    },
+    "invented_scene_content": {
+      "type": "boolean"
+    },
+    "two_distinct_cues": {
+      "type": "boolean"
+    },
+    "both_cues_textually_diagnostic": {
+      "type": "boolean"
+    },
+    "mechanism_link_in_each_sentence": {
+      "type": "boolean"
+    },
+    "text_alone_target_decodable": {
+      "type": "boolean"
+    },
+    "no_instance_level_conclusion": {
+      "type": "boolean"
+    },
+    "metadata_or_quality_leakage": {
+      "type": "boolean"
+    },
+    "semantic_preservation": {
+      "type": "boolean"
+    },
+    "specificity_score": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "diagnosticity_score": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "accept": {
+      "type": "boolean"
+    },
+    "failure_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "target_supported",
+    "all_anchors_visible",
+    "counterfactual_claims_localizable",
+    "invented_scene_content",
+    "two_distinct_cues",
+    "both_cues_textually_diagnostic",
+    "mechanism_link_in_each_sentence",
+    "text_alone_target_decodable",
+    "no_instance_level_conclusion",
+    "metadata_or_quality_leakage",
+    "semantic_preservation",
+    "specificity_score",
+    "diagnosticity_score",
+    "accept",
+    "failure_reasons"
+  ],
+  "additionalProperties": false
+}

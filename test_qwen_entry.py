@@ -2,12 +2,14 @@
 
 from __future__ import annotations
 
-import ast
+from contextlib import redirect_stderr
+from io import StringIO
 import json
 import tempfile
 import unittest
 from pathlib import Path
 
+from evaluate_qwen25_vl_7b import MODEL_NAME, adapter_command, parse_args
 from local_runtime import require_local_checkpoint, validate_qwen25_vl_7b_checkpoint
 
 
@@ -23,20 +25,29 @@ class SingleModelEntryTests(unittest.TestCase):
         )
 
     def test_model_name_is_fixed_and_generic_cli_flag_is_absent(self) -> None:
-        source = ENTRY.read_text(encoding="utf-8")
-        module = ast.parse(source)
-        assignments = {
-            target.id: node.value
-            for node in module.body
-            if isinstance(node, ast.Assign)
-            for target in node.targets
-            if isinstance(target, ast.Name)
-        }
-        self.assertEqual(
-            ast.literal_eval(assignments["MODEL_NAME"]), "Qwen2.5-VL-7B-Instruct"
-        )
-        self.assertNotIn('"--model-name"', source)
-        self.assertIn("validate_qwen25_vl_7b_checkpoint(args.model_path)", source)
+        common = ["--data", "manifest.jsonl", "--model-path", "checkpoint", "--output-dir", "runs"]
+        self.assertEqual(MODEL_NAME, "Qwen2.5-VL-7B-Instruct")
+        self.assertEqual(parse_args(common).condition, "image_text")
+        with redirect_stderr(StringIO()), self.assertRaises(SystemExit):
+            parse_args([*common, "--model-name", "another-model"])
+
+    def test_routes_each_condition_and_preserves_image_text_defaults(self) -> None:
+        common = ["--data", "manifest.jsonl", "--model-path", "checkpoint", "--output-dir", "runs"]
+        for condition, filename in (
+            ("image_only", "evaluate_transformers_aigc.py"),
+            ("text_only", "evaluate_transformers_aigc_text_support_v2.py"),
+            ("image_text", "evaluate_qwen25_vl_7b.py"),
+        ):
+            with self.subTest(condition=condition):
+                command = adapter_command(parse_args([*common, "--condition", condition, "--resume"]))
+                self.assertEqual(Path(command[1]), ROOT / "qwen" / filename)
+                self.assertIn("--resume", command)
+                self.assertNotIn("--condition", command)
+                if condition == "text_only":
+                    self.assertEqual(command[command.index("--batch-size") + 1], "256")
+                if condition == "image_text":
+                    self.assertNotIn("--model-name", command)
+                    self.assertNotIn("--batch-size", command)
 
     def test_checkpoint_guard_accepts_only_qwen25_vl_7b_dimensions(self) -> None:
         base = {
